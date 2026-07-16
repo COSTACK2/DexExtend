@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DexExtend</string>
+    <string name="tile_label">DexExtend</string>
+
+    <!-- Tela principal -->
+    <string name="main_title">DexExtend</string>
+    <string name="main_subtitle">Modo desktop para monitor ou TV</string>
+    <string name="toggle_label_off">Desativado</string>
+    <string name="toggle_label_on">Ativado</string>
+    <string name="status_no_display">Nenhum monitor ou TV conectado</string>
+    <string name="status_display_connected">Conectado a: %1$s</string>
+    <string name="status_display_active">Transmitindo em modo %1$s • %2$s</string>
+    <string name="btn_settings">Configurações</string>
+    <string name="btn_restore">Restaurar</string>
+    <string name="btn_restore_confirm_title">Restaurar configurações?</string>
+    <string name="btn_restore_confirm_msg">Isso vai voltar todas as opções do DexExtend para os valores padrão de fábrica.</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_confirm">Confirmar</string>
+
+    <!-- Limitação honesta, mostrada na tela principal e nas configurações -->
+    <string name="disclaimer_title">Sobre esta versão</string>
+    <string name="disclaimer_body">O DexExtend usa somente APIs públicas do Android (DisplayManager, Presentation e MediaRouter). Ele entrega a melhor experiência possível de tela estendida/espelhada em um monitor ou TV, mas não é e não pretende ser uma cópia 100%% idêntica do Samsung DeX: recursos como o modo desktop nativo da Samsung, drivers proprietários de vídeo e o protocolo DeX via USB são exclusivos de aparelhos Samsung e não estão disponíveis para apps de terceiros sem root.</string>
+
+    <string name="no_icon_title">Este app não tem ícone</string>
+    <string name="no_icon_body">O DexExtend não aparece na gaveta de apps nem na tela inicial - por isso você só chega aqui pela notificação (quando o modo está ativo) ou digitando *#*#3398#*#* no app Telefone. O tile nas Configurações rápidas continua ligando/desligando o modo normalmente sem precisar abrir esta tela.</string>
+
+    <!-- Configurações -->
+    <string name="settings_title">Configurações do DexExtend</string>
+    <string name="settings_section_general">Geral</string>
+    <string name="settings_auto_hdmi">Ativar automaticamente ao conectar</string>
+    <string name="settings_auto_hdmi_desc">Liga o DexExtend sozinho quando detectar um monitor ou TV via cabo USB-C/HDMI ou conexão sem fio</string>
+    <string name="settings_keep_running">Manter monitoramento em segundo plano</string>
+    <string name="settings_keep_running_desc">Necessário para detectar a conexão do monitor mesmo com o app fechado</string>
+
+    <string name="settings_section_display">Modo de exibição</string>
+    <string name="settings_mode_mirror">Espelhado</string>
+    <string name="settings_mode_mirror_desc">Mesma tela do celular replicada no monitor/TV</string>
+    <string name="settings_mode_extend">Estendido (área de trabalho)</string>
+    <string name="settings_mode_extend_desc">Área de trabalho independente no monitor, celular continua livre para uso</string>
+
+    <string name="settings_section_performance">Performance</string>
+    <string name="settings_resolution">Resolução de saída</string>
+    <string name="settings_quality">Qualidade de imagem</string>
+    <string name="settings_low_latency">Priorizar baixa latência</string>
+    <string name="settings_low_latency_desc">Reduz qualidade/atraso de processamento para deixar o vídeo o mais fluido possível</string>
+    <string name="settings_high_refresh">Usar a maior taxa de atualização compatível com o monitor</string>
+
+    <string name="quality_low">Economia (menor atraso)</string>
+    <string name="quality_medium">Equilibrada</string>
+    <string name="quality_high">Alta definição</string>
+
+    <string name="resolution_auto">Automática (recomendado)</string>
+    <string name="resolution_720p">HD • 1280×720</string>
+    <string name="resolution_1080p">Full HD • 1920×1080</string>
+    <string name="resolution_1440p">QHD • 2560×1440</string>
+
+    <!-- Notificação -->
+    <string name="notif_channel_name">Status do DexExtend</string>
+    <string name="notif_title_active">DexExtend ativo</string>
+    <string name="notif_text_active">Transmitindo para o monitor/TV externo</string>
+    <string name="notif_action_stop">Desligar</string>
+    <string name="notif_title_waiting">DexExtend aguardando conexão</string>
+    <string name="notif_text_waiting">Conecte um monitor ou TV para iniciar</string>
+
+    <!-- Extras -->
+    <string name="desktop_empty_hint">Toque em um app abaixo para abri-lo em uma janela nesta tela</string>
+    <string name="restored_message">Configurações restauradas para o padrão</string>
+</resources>

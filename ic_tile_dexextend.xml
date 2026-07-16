@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone monocromático (obrigatório para tiles: o sistema aplica a cor
+     automaticamente conforme o estado ativo/inativo do tile) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- Corpo do monitor (contorno) -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M3,4 L21,4 C21.55,4 22,4.45 22,5 L22,15 C22,15.55 21.55,16 21,16 L3,16 C2.45,16 2,15.55 2,15 L2,5 C2,4.45 2.45,4 3,4 Z M4,6 L4,14 L20,14 L20,6 Z" />
+    <!-- Haste e base do monitor -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M9,18 L15,18 L15,19.5 L9,19.5 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M6.5,20 L17.5,20 C18.05,20 18.5,20.45 18.5,21 C18.5,21.55 18.05,22 17.5,22 L6.5,22 C5.95,22 5.5,21.55 5.5,21 C5.5,20.45 5.95,20 6.5,20 Z" />
+    <!-- Ponto central representando o sinal transmitido -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M11,9 C11,8.45 11.45,8 12,8 C12.55,8 13,8.45 13,9 C13,9.55 12.55,10 12,10 C11.45,10 11,9.55 11,9 Z" />
+</vector>

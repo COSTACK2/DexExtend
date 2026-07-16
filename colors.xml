@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundo em gradiente -->
+    <color name="bg_gradient_start">#1B0E2E</color>
+    <color name="bg_gradient_mid">#120A22</color>
+    <color name="bg_gradient_end">#050208</color>
+
+    <!-- Superfícies e cartões -->
+    <color name="surface_card">#211230</color>
+    <color name="surface_card_alt">#2A1740</color>
+
+    <!-- Cor de destaque quando o DexExtend está ATIVO (azul claro, como nos tiles do Android) -->
+    <color name="accent_active">#7FD1FF</color>
+    <color name="accent_active_dark">#3E9BDB</color>
+
+    <!-- Cor neutra quando o DexExtend está INATIVO -->
+    <color name="accent_inactive">#4A4458</color>
+
+    <!-- Roxo de destaque secundário -->
+    <color name="accent_purple">#9B6BFF</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_disabled">#66FFFFFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="status_ok">#4CD964</color>
+    <color name="status_warn">#FFB020</color>
+</resources>
