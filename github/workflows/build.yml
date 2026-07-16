@@ -1,0 +1,43 @@
+name: Build DexExtend APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código do repositório
+        uses: actions/checkout@v4
+
+      - name: Extrair o projeto do DexExtend.zip
+        run: unzip -o DexExtend.zip -d extracted
+
+      - name: Instalar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Instalar Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Aceitar licencas do Android SDK
+        run: yes | sdkmanager --licenses || true
+
+      - name: Instalar Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+
+      - name: Compilar APK de debug
+        working-directory: extracted/DexExtend
+        run: gradle assembleDebug --stacktrace
+
+      - name: Disponibilizar o APK para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: DexExtend-apk
+          path: extracted/DexExtend/app/build/outputs/apk/debug/*.apk
